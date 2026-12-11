@@ -32,7 +32,8 @@ metadata/time sync with paired earbuds. Those are the next build steps.
 
 See [`docs/PINOUT.md`](docs/PINOUT.md) for full wiring (based on
 Anand-Dev7/ESP32_MP3_Player's OLED+SD+button layout, extended with an
-I2S DAC and a wired/wireless mode button).
+I2S DAC and a wired/wireless mode button), and
+[`docs/BOM.md`](docs/BOM.md) for what to purchase.
 
 - ESP32 DevKit (original WROOM-32/WROVER — must have Classic Bluetooth)
 - MicroSD card module (SPI) + microSD card (Class 10+, FAT32)
